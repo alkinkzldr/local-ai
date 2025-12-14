@@ -1,5 +1,5 @@
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: system-ui, Avenir, Verdana, Geneva, Tahoma, sans-serif, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
@@ -11,6 +11,18 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+  /* color palette for webpage themes */
+    --color-50: #ffffff;
+  --color-150: #f2f2f2;
+  --color-250: #dddddd;
+  --color-350: #c9c9c9;
+  --color-450: #b5b5b5;
+  --color-550: #a0a0a0;
+  --color-650: #8c8c8c;
+  --color-750: #777777;
+  --color-850: #636363;
+  --color-950: #323232;
 }
 
 a {
@@ -24,8 +36,6 @@ a:hover {
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
   min-width: 320px;
   min-height: 100vh;
 }
@@ -59,10 +69,8 @@ button:focus-visible {
 }
 
 #app {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+  width: 100%;
+  min-height: 100vh;
 }
 
 @media (prefers-color-scheme: light) {
